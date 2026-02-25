@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        android:padding="16dp"
+        tools:context=".MainActivity">
+
+        <!-- Contenedor vertical para contador y botones -->
+        <LinearLayout
+            android:id="@+id/containerVertical"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/fragmentContainer"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- Contador grande -->
+            <TextView
+                android:id="@+id/textViewCounter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/textView_default_text"
+                android:textSize="48sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_gravity="center"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- Contenedor horizontal de botones -->
+            <LinearLayout
+                style="?android:attr/buttonBarStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <!-- Botón Incrementar -->
+                <Button
+                    android:id="@+id/buttonIncrement"
+                    style="?android:attr/buttonBarButtonStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/inc_btn"
+                    android:textColor="@android:color/white"
+                    android:backgroundTint="@color/asc_color"
+                    android:padding="16dp"
+                    android:textSize="18sp"
+                    android:layout_marginEnd="8dp"
+                    app:cornerRadius="12dp" />
+
+                <!-- Botón Decrementar -->
+                <Button
+                    android:id="@+id/buttonDecrement"
+                    style="?android:attr/buttonBarButtonStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/dec_btn"
+                    android:textColor="@android:color/white"
+                    android:backgroundTint="@color/desc_color"
+                    android:padding="16dp"
+                    android:textSize="18sp"
+                    android:layout_marginStart="8dp"
+                    app:cornerRadius="12dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Contenedor del Fragment con estilo tarjeta -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/fragmentContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:padding="8dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/containerVertical"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+            <!-- El Fragment se agregará aquí -->
+        </androidx.cardview.widget.CardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+

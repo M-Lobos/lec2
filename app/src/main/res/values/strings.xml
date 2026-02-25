@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">lec2</string>
+    <!-- TODO: Variable xml names and texts -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="textView_default_text">0</string>
+
+    <string name="inc_btn">Incrementar</string>
+    <string name="dec_btn">Decrementar</string>
+
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/desc_color"
+    tools:context=".FragmentCounter">
+
+
+    <!-- Contenedor tipo tarjeta -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+        android:background="@color/txt_frg"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="8dp">
+
+        <!-- Contador dentro de la tarjeta -->
+        <TextView
+            android:id="@+id/textViewFragmentCounter"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="@string/textView_default_text"
+            android:textColor="@color/txt_frg"
+            android:background="@color/white"
+            android:textSize="48sp"
+            android:textStyle="bold" />
+    </androidx.cardview.widget.CardView>
+
+</FrameLayout>
